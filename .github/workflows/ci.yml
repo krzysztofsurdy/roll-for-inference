@@ -25,8 +25,6 @@ jobs:
           enable-cache: true
           cache-dependency-glob: uv.lock
 
-      # --locked fails if uv.lock is out of date with pyproject.toml.
-      # Python version comes from .python-version.
       - run: uv sync --locked
 
       - run: make check
