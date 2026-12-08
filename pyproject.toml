@@ -20,3 +20,21 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+[tool.pyright]
+include = ["src", "tests"]
+typeCheckingMode = "strict"
+pythonVersion = "3.13"
+
+[tool.ruff.lint]
+select = [
+    "I",
+    "B",
+    "UP",
+    "SIM",
+    "RUF",
+    "PT",
+    "N",
+    "E",
+    "F"
+]
