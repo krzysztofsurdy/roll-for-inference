@@ -1,4 +1,4 @@
-.PHONY: check test
+.PHONY: check test fix setup
 
 check: test
 	uv run ruff check .
@@ -10,3 +10,8 @@ test:
 
 fix:
 	uv run ruff check --fix
+	uv run ruff format
+
+setup:
+	uv sync
+	uv run pre-commit install
