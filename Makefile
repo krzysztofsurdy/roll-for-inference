@@ -7,3 +7,6 @@ check: test
 
 test:
 	uv run pytest -q
+
+fix:
+	uv run ruff check --fix
